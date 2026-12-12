@@ -1,6 +1,6 @@
 # TrayIconManager
 
-[**⬇️ DOWNLOAD TRAYICONMANAGER (Windows x64)**](program_compiled/TrayIconManager.exe)
+[⬇️ DOWNLOAD FOR WINDOWS](../../releases/latest/download/TrayIconManager.exe)
 
 A Windows utility to manage and hide notification area (system tray) icons without terminating their associated processes.
 
@@ -35,7 +35,7 @@ A Windows utility to manage and hide notification area (system tray) icons witho
 
 # TrayIconManager (Español)
 
-[**⬇️ DESCARGAR TRAYICONMANAGER (Windows x64)**](program_compiled/TrayIconManager.exe)
+[⬇️ DOWNLOAD FOR WINDOWS](../../releases/latest/download/TrayIconManager.exe)
 
 Una utilidad para Windows que permite gestionar y ocultar iconos del área de notificación (bandeja del sistema) sin cerrar los procesos asociados.
 
